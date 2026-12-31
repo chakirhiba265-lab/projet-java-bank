@@ -4,7 +4,7 @@
         <class>com.smartbank.model.User</class>
         <class>com.smartbank.model.Customer</class>
         <class>com.smartbank.model.Account</class>
-        <class>com.smartbank.model.Employee</class>
+        <class>com.smartbank.model.employe</class>
         <class>com.smartbank.model.Transaction</class>
         <class>com.smartbank.model.BankCard</class>
         <class>com.smartbank.model.Credit</class>
